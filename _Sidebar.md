@@ -1,4 +1,4 @@
-* [Getting Started](https://github.com/zesty-io/node-sdk/wiki/Start)
+* [Getting Started](https://github.com/zesty-io/node-sdk/wiki/Getting-Started)
 * [Instantiation](https://github.com/zesty-io/node-sdk/wiki/Instantiation)
 * [Instance](https://github.com/zesty-io/node-sdk/wiki/Instances)
   * [Content]
