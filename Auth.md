@@ -1,5 +1,3 @@
-# Auth
-
 > Most of the time you will not need to interact with the `auth-api` directly. The process of authentication and re-authentication is handle internally in the SDK.
 
 ## `login`
