@@ -1,8 +1,8 @@
-* [Start](https://github.com/zesty-io/node-sdk/wiki/Start)
+* [Getting Started](https://github.com/zesty-io/node-sdk/wiki/Start)
 * [Instantiation](https://github.com/zesty-io/node-sdk/wiki/Instantiation)
-* [Instance]
+* [Instance](https://github.com/zesty-io/node-sdk/wiki/Instances)
   * [Content]
-  * [Schema]
+  * [Schema/Model]
   * [Stylesheet]
   * [JavaScript]
 * [Media](https://github.com/zesty-io/node-sdk/wiki/Media)
