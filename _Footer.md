@@ -1,1 +1,1 @@
-[Zesty.io](https://zesty.io)
+[Create a free Zesty.io account](https://accounts.zesty.io/signup)
