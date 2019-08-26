@@ -1,5 +1,3 @@
-# Getting Started
-
 This is a basic example of how to setup an authenticated SDK instance and request data.
 
 ```JavaScript
