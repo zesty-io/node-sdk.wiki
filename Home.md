@@ -1,5 +1,3 @@
-Welcome to the node-sdk wiki!
-
 # Getting Started
 This is a basic example of how to setup an authenticated SDK instance and request data.
 
@@ -37,5 +35,5 @@ main();
 
 ## Further explantions of the example code
 
-1. [Instantiation an authenticated instance](https://github.com/zesty-io/node-sdk/wiki/Instantiation)
-2. [Request instance data]()
+1. [Instantiation of an authenticated instance](https://github.com/zesty-io/node-sdk/wiki/Instantiation)
+2. [Requesting instance data](https://github.com/zesty-io/node-sdk/wiki/Instantiation)
