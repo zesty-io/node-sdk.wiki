@@ -8,7 +8,7 @@
     * [JavaScript]
     * [Views]
     * [Audit Trail](https://github.com/zesty-io/node-sdk/wiki/instance-audit-trail)
-    * [Document Head Tags]
+    * [Document Head Tags](https://github.com/zesty-io/node-sdk/wiki/instance-head-tags)
     * [Navigations]
     * [Settings]
   * [Media](https://github.com/zesty-io/node-sdk/wiki/media)

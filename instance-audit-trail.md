@@ -4,14 +4,14 @@ AuditTrail entries can only be retrived. Creation is reserved for internal Zesty
 
 ---
 
-Provides methods to retrieve and filter audit trail entries. See documentation here.
+*All examples assume a properly [authenticated SDK instance](https://github.com/zesty-io/node-sdk/wiki/instantiation)*
 
 Get all audit trail entries:
 ```JavaScript
 try {
   const res = await sdk.instance.getAuditLogs();
 } catch (err) {
-  console.log(err);
+  console.error(err);
 }
 ```
 
@@ -22,7 +22,7 @@ const auditZUID = "15-..."; // Audit trail entry ZUIDs begin with 15
 try {
   const res = await sdk.instance.getAuditLog(auditZUID);
 } catch (err) {
-  console.log(err);
+  console.error(err);
 }
 ```
 
@@ -50,6 +50,6 @@ try {
     dir: "desc"
   });
 } catch (err) {
-  console.log(err);
+  console.error(err);
 }
 ```
