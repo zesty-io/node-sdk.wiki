@@ -38,14 +38,15 @@ const instance = await authedSDK()
 ### [Promise syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)
 ```JavaScript
 const auth = new SDK.Auth();
-const session = auth.login(
+const sdk = auth.login(
   process.env.ZESTY_USER_EMAIL,
   process.env.ZESTY_USER_PASSWORD
-).catch(err => {
+).then(session => {
+  return new SDK(process.env.ZESTY_INSTANCE_ZUID, session.token);
+}).catch(err => {
   console.error(err)
   // Handle errors. e.g. send to logging service
   // re throw error
   throw err
 })
-const instance = new SDK(process.env.ZESTY_INSTANCE_ZUID, session.token);
 ```
