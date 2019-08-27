@@ -3,9 +3,14 @@
 * [Services](https://github.com/zesty-io/node-sdk/wiki/services)
   * [Instance](https://github.com/zesty-io/node-sdk/wiki/instance)
     * [Content](https://github.com/zesty-io/node-sdk/wiki/instance-content)
-    * [Model](https://github.com/zesty-io/node-sdk/wiki/instance-model)
+    * [Model & Fields](https://github.com/zesty-io/node-sdk/wiki/instance-model)
     * [Stylesheet]
     * [JavaScript]
+    * [Views]
+    * [Audit Logs]
+    * [Document Head Tags]
+    * [Navigations]
+    * [Settings]
   * [Media](https://github.com/zesty-io/node-sdk/wiki/media)
   * [Account](https://github.com/zesty-io/node-sdk/wiki/account)
   * [Auth](https://github.com/zesty-io/node-sdk/wiki/auth)
