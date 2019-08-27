@@ -12,7 +12,7 @@ If needed these REST endpoints can be consumed directly. The `node-sdk` simply p
 * [Stylesheet]
 * [JavaScript]
 * [Views]
-* [Audit Logs]
+* [Audit Trail](https://github.com/zesty-io/node-sdk/wiki/instance-audit-trail)
 * [Document Head Tags]
 * [Navigations]
 * [Settings]
