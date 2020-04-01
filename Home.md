@@ -1,6 +1,11 @@
 # Getting Started
 This is a basic example of how to setup an authenticated SDK instance and request data.
 
+*Requires [Nodejs](https://nodejs.org/) installed on your system.
+
+1) Use a package manager to install the SDK. e.g. `npm install @zesty-io/sdk`
+
+2) Create an example file
 ```JavaScript
 // example/basic/index.js
 
@@ -32,6 +37,7 @@ async function main() {
 main();
 ```
 
+3) Run the example with `node index.js`
 
 ## Further explantions of the example code
 
