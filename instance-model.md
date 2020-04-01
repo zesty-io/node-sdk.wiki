@@ -32,7 +32,7 @@ try {
 ```javascript
 try {
   const modelZUID = "6-...";
-  const res = await sdk.instance.getFields(modelZUID);
+  const res = await sdk.instance.getModelFields(modelZUID);
 } catch (err) {
   console.log(err);
 }
@@ -44,7 +44,7 @@ try {
 try {
   const modelZUID = "6-...";
   const fieldZUID = "12-..."; // Field ZUIDs begin 12
-  const res = await sdk.instance.getField(modelZUID, fieldZUID);
+  const res = await sdk.instance.getModelField(modelZUID, fieldZUID);
 } catch (err) {
   console.log(err);
 }
