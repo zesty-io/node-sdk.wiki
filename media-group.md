@@ -1,6 +1,6 @@
 # Groups
 
-Groups act as a way to organize media assets into related collections. They can also be nparented to create related group hierarchies.
+Groups act as a way to organize media assets into related collections. They can also be parented to create related group hierarchies.
 
 *All examples assume a properly [authenticated SDK instance](https://github.com/zesty-io/node-sdk/wiki/instantiation)*
 
