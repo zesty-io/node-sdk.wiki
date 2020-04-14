@@ -5,12 +5,12 @@
     * [Content](https://github.com/zesty-io/node-sdk/wiki/instance-content)
     * [Model & Fields](https://github.com/zesty-io/node-sdk/wiki/instance-model)
     * [Stylesheet](https://github.com/zesty-io/node-sdk/wiki/instance-stylesheet)
-    * [JavaScript]
+    <!-- * [JavaScript] -->
     * [Views](https://github.com/zesty-io/node-sdk/wiki/instance-view)
     * [Audit Trail](https://github.com/zesty-io/node-sdk/wiki/instance-audit-trail)
     * [Head Tags](https://github.com/zesty-io/node-sdk/wiki/instance-head-tags)
-    * [Navigations]
-    * [Settings]
+    <!-- * [Navigations] -->
+    <!-- * [Settings] -->
   * [Media](https://github.com/zesty-io/node-sdk/wiki/media)
   * [Account](https://github.com/zesty-io/node-sdk/wiki/account)
   * [Auth](https://github.com/zesty-io/node-sdk/wiki/auth)

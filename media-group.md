@@ -1,3 +1,7 @@
+# Groups
+
+Groups act as a way to organize media assets into related collections. They can also be nparented to create related group hierarchies.
+
 *All examples assume a properly [authenticated SDK instance](https://github.com/zesty-io/node-sdk/wiki/instantiation)*
 
 **Get all groups from a bin:**

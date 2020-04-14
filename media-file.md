@@ -2,7 +2,6 @@
 
 Media is how you can manage assets for an instance. Using media you can upload any type of file to get a globally cached URL for that asset.
 
-
 _All examples assume a properly [authenticated SDK instance](https://github.com/zesty-io/node-sdk/wiki/instantiation)_
 
 **Create a file:**
